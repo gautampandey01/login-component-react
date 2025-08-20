@@ -1,0 +1,146 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Core colors - Futuristic blue/black theme */
+    --background: 220 15% 8%;
+    --foreground: 210 40% 98%;
+
+    /* Card and surface colors */
+    --card: 220 20% 12%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 220 20% 12%;
+    --popover-foreground: 210 40% 98%;
+
+    /* Brand colors - Futuristic blue theme */
+    --primary: 210 100% 60%;
+    --primary-foreground: 220 15% 8%;
+    --primary-glow: 195 100% 70%;
+    --primary-dark: 220 100% 40%;
+
+    --secondary: 220 15% 18%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 220 15% 18%;
+    --muted-foreground: 220 10% 65%;
+
+    --accent: 200 80% 20%;
+    --accent-foreground: 195 100% 80%;
+
+    /* Status colors */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 210 40% 98%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 220 15% 8%;
+
+    /* Form elements */
+    --border: 220 20% 25%;
+    --input: 220 20% 15%;
+    --ring: 210 100% 60%;
+
+    --radius: 0.75rem;
+
+    /* Custom design tokens - Futuristic */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-secondary: linear-gradient(180deg, hsl(var(--background)), hsl(220 25% 15%));
+    --gradient-card: linear-gradient(135deg, hsl(220 20% 12%), hsl(220 25% 18%));
+    --gradient-cyber: linear-gradient(45deg, hsl(var(--primary)) 0%, hsl(var(--primary-glow)) 50%, hsl(var(--primary-dark)) 100%);
+    --shadow-neon: 0 0 20px hsl(var(--primary) / 0.3), 0 0 40px hsl(var(--primary) / 0.1);
+    --shadow-soft: 0 4px 20px -4px hsl(0 0% 0% / 0.4);
+    --shadow-strong: 0 10px 40px -10px hsl(0 0% 0% / 0.6);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    /* Sidebar (keeping structure) */
+    --sidebar-background: 220 20% 10%;
+    --sidebar-foreground: 210 40% 90%;
+    --sidebar-primary: 210 100% 60%;
+    --sidebar-primary-foreground: 220 15% 8%;
+    --sidebar-accent: 220 15% 18%;
+    --sidebar-accent-foreground: 210 40% 90%;
+    --sidebar-border: 220 20% 20%;
+    --sidebar-ring: 210 100% 60%;
+  }
+
+  .dark {
+    /* Light mode for dark theme toggle - Lighter blue/cyber theme */
+    --background: 200 30% 95%;
+    --foreground: 220 20% 15%;
+
+    /* Card and surface colors */
+    --card: 200 20% 98%;
+    --card-foreground: 220 20% 15%;
+
+    --popover: 200 20% 98%;
+    --popover-foreground: 220 20% 15%;
+
+    /* Brand colors - Lighter cyber theme */
+    --primary: 210 100% 50%;
+    --primary-foreground: 200 30% 95%;
+    --primary-glow: 195 100% 60%;
+    --primary-dark: 220 100% 30%;
+
+    --secondary: 200 15% 88%;
+    --secondary-foreground: 220 20% 15%;
+
+    --muted: 200 15% 88%;
+    --muted-foreground: 220 15% 40%;
+
+    --accent: 200 60% 85%;
+    --accent-foreground: 220 100% 30%;
+
+    /* Status colors - Light theme */
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 200 30% 95%;
+
+    --success: 142 70% 45%;
+    --success-foreground: 200 30% 95%;
+
+    --warning: 38 85% 55%;
+    --warning-foreground: 220 20% 15%;
+
+    /* Form elements */
+    --border: 200 20% 80%;
+    --input: 200 15% 90%;
+    --ring: 210 100% 50%;
+
+    /* Custom design tokens - Light cyber */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-secondary: linear-gradient(180deg, hsl(var(--background)), hsl(200 20% 90%));
+    --gradient-card: linear-gradient(135deg, hsl(200 20% 98%), hsl(200 15% 92%));
+    --gradient-cyber: linear-gradient(45deg, hsl(var(--primary)) 0%, hsl(var(--primary-glow)) 50%, hsl(var(--primary-dark)) 100%);
+    --shadow-neon: 0 0 20px hsl(var(--primary) / 0.2), 0 0 40px hsl(var(--primary) / 0.05);
+    --shadow-soft: 0 4px 20px -4px hsl(var(--primary) / 0.15);
+    --shadow-strong: 0 10px 40px -10px hsl(var(--primary) / 0.25);
+
+    /* Sidebar (keeping structure) */
+    --sidebar-background: 200 20% 92%;
+    --sidebar-foreground: 220 20% 20%;
+    --sidebar-primary: 210 100% 50%;
+    --sidebar-primary-foreground: 200 30% 95%;
+    --sidebar-accent: 200 15% 88%;
+    --sidebar-accent-foreground: 220 20% 20%;
+    --sidebar-border: 200 20% 85%;
+    --sidebar-ring: 210 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
